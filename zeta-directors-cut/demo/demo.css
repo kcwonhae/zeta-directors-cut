@@ -1,0 +1,25 @@
+/* 데모 배치: 왼쪽 연습용 대화, 오른쪽 실제 패널(사이드 패널과 비슷한 폭) */
+
+.demo-body { overflow: hidden; }
+.demo-layout { display: flex; height: 100vh; }
+.demo-panel { flex: none; width: 400px; border-left: 1px solid var(--line); }
+
+.demo-chat { flex: 1; display: flex; flex-direction: column; min-width: 0; background: #0f1013; }
+.demo-chat-head { padding: 20px 28px 14px; border-bottom: 1px solid var(--line); }
+.demo-chat-head h1 { margin: 0; font-size: 16px; }
+.demo-chat-head p { margin: 6px 0 0; max-width: 62ch; color: var(--muted); font-size: 13px; }
+
+.demo-log { flex: 1; overflow-y: auto; margin: 0; padding: 22px 28px; list-style: none; }
+.demo-msg { max-width: 62ch; margin-bottom: 14px; padding: 10px 14px; border-radius: 8px; font-size: 14.5px; line-height: 1.7; }
+.demo-msg.is-ai { background: var(--surface); }
+.demo-msg.is-user { margin-left: auto; background: var(--surface-2); }
+.demo-who { display: block; margin-bottom: 2px; font-size: 11px; font-weight: 700; color: var(--muted); }
+.demo-foot { margin: 0; padding: 10px 28px 18px; font-size: 12px; color: var(--faint); }
+
+.demo-body .dc-toast { left: auto; right: 16px; width: 368px; }
+
+@media (max-width: 800px) {
+  .demo-layout { flex-direction: column; }
+  .demo-panel { width: 100%; height: 60vh; border-left: 0; border-top: 1px solid var(--line); }
+  .demo-body .dc-toast { left: 16px; width: auto; }
+}

@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "ZETA: DIRECTOR'S CUT",
+  "version": "0.1.0",
+  "description": "오늘의 독자가 내일의 작가가 되는 곳. 제타 시나리오를 설계하고, 직접 테스트하고, 버전별로 고쳐 나가는 작가용 사이드 패널.",
+  "permissions": ["storage", "sidePanel", "clipboardWrite"],
+  "host_permissions": ["https://zeta-ai.io/*", "https://www.zeta-ai.io/*"],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "sidepanel/sidepanel.html" },
+  "action": {
+    "default_title": "ZETA: DIRECTOR'S CUT 열기",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "content_scripts": [
+    {
+      "matches": ["https://zeta-ai.io/*", "https://www.zeta-ai.io/*"],
+      "js": ["content/zeta-adapter.js", "content/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

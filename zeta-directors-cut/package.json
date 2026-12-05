@@ -1,0 +1,9 @@
+{
+  "name": "zeta-directors-cut",
+  "private": true,
+  "description": "테스트 실행용 설정. 익스텐션 실행에는 필요 없고, 외부 패키지도 없다.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

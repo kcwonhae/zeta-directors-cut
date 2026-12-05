@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZETA: DIRECTOR'S CUT</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <!-- 화면 내용은 모두 sidepanel.js가 그린다. 사이드 패널은 제타와 다른 문서라 CSS가 서로 섞이지 않는다. -->
+  <div class="dc-app">
+    <header id="dc-header" class="dc-header"></header>
+    <nav id="dc-tabs" class="dc-tabs" role="tablist" aria-label="작업 단계" hidden></nav>
+    <main id="dc-main" class="dc-main"><p class="dc-hint">불러오는 중…</p></main>
+  </div>
+  <div id="dc-toast" class="dc-toast" role="status" aria-live="polite"></div>
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>
