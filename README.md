@@ -229,7 +229,7 @@ STUDIO에서 생성한 요청문을 ChatGPT 또는 Claude에 전달한 뒤, 반�
 | zeta-adapter.js | 웹페이지에서 사용자가 선택한 텍스트 가져오기 |
 | storage.js | 작품 및 테스트 데이터 저장과 복원 |
 
-주요 함수와 데이터 흐름, 기능별 수정 위치는 [개발 문서](docs/DEVELOPMENT.md)에 정리했습니다.
+주요 함수와 데이터 흐름, 기능별 수정 위치는 [개발 문서](./zeta-directors-cut/docs/DEVELOPMENT.md)에 정리했습니다.
 
 ## 09. 테스트 및 AI 활용
 
@@ -243,7 +243,7 @@ STUDIO에서 생성한 요청문을 ChatGPT 또는 Claude에 전달한 뒤, 반�
 
 Chrome에 익스텐션을 로드하고 데모 페이지에서 주요 사용 시나리오도 실행했습니다. 실제 제타 웹에서의 전체 연동은 아직 검증하지 못했습니다.
 
-세부 테스트 항목과 검증 범위는 [테스트 문서](docs/TEST_CASES.md)에서 확인할 수 있습니다.
+세부 테스트 항목과 검증 범위는 [테스트 문서](./zeta-directors-cut/docs/TEST_CASES.md)에서 확인할 수 있습니다.
 
 ### AI 활용
 
@@ -253,7 +253,7 @@ AI가 제안한 기능을 모두 구현하기보다는 기존 제타 기능과�
 
 이후 코드를 수정하거나 새로운 기능을 추가할 때 참고할 수 있도록 주요 로직의 역할과 상태 변경 과정도 문서와 주석으로 정리했습니다.
 
-AI 활용 과정은 [AI_USAGE.md](docs/AI_USAGE.md)에 기록했습니다.
+AI 활용 과정은 [AI_USAGE.md](./zeta-directors-cut/docs/AI_USAGE.md)에 기록했습니다.
 
 ## 10. 아쉬웠던 점 및 향후 개선 방향
 
