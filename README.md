@@ -287,11 +287,11 @@ AI 활용 과정은 [AI_USAGE.md](docs/AI_USAGE.md)에 기록했습니다.
 
 ## 개발 문서
 
-- [기획 및 서비스 분석](docs/ANALYSIS.md)
-- [개발 구조 및 주요 함수](docs/DEVELOPMENT.md)
-- [AI 활용 과정](docs/AI_USAGE.md)
-- [테스트 결과](docs/TEST_CASES.md)
-- [실제 제타 연동 확인 항목](docs/ZETA_CHECKLIST.md)
+- [기획 및 서비스 분석](./docs/ANALYSIS.md)
+- [개발 구조 및 주요 함수](./docs/DEVELOPMENT.md)
+- [AI 활용 과정](./docs/AI_USAGE.md)
+- [테스트 결과](./docs/TEST_CASES.md)
+- [실제 제타 연동 확인 항목](./docs/ZETA_CHECKLIST.md)
 
 ---
 
